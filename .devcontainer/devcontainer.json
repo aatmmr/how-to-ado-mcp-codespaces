@@ -1,0 +1,6 @@
+{
+    "name": "How to ADO MCP in Codespaces",
+    "features": {
+        "ghcr.io/devcontainers/features/azure-cli:1": {}
+    }
+}
